@@ -1,0 +1,4 @@
+﻿issueId,issueType,location,description,reportDate,priority,reportedBy,assignedTo,status
+CITY-2026-001,StreetLight,Avenue Mohammed V,Lampadaire en panne près de la pharmacie,2026-11-20,High,Citizen01,UrbanTeam01,Reported
+CITY-2026-002,Road,Rue Ibn Sina,Nid-de-poule sur la voie droite,2026-11-20,Medium,Citizen02,,Reported
+CITY-2026-003,Waste,Place des Nations Unies,Conteneur à déchets débordant,2026-11-20,Low,Citizen03,,Reported
