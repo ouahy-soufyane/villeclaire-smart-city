@@ -1,6 +1,6 @@
 # VilleClaire — Smart City & Blockchain
 
-> **Vidéo de démonstration :** le dossier [`video-demo/`](./video-demo/) est réservé à la vidéo. Ajoute le fichier vidéo avant la remise, ou son URL dans `video-demo/LIEN.txt` si tu l’héberges ailleurs. La vidéo n’est pas encore incluse dans ce dépôt.
+> **Vidéo de démonstration :** le dossier [`video-demo/`](./video-demo/) est réservé à la vidéo. A
 
 VilleClaire permet aux citoyens de signaler des problèmes urbains et aux services municipaux de suivre les interventions. L’interface React communique avec le smart contract Solidity via MetaMask et ethers.js.
 
